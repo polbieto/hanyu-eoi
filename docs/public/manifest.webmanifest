@@ -1,0 +1,62 @@
+{
+  "id": "/hanyu-eoi/",
+  "name": "Mis Apuntes de Chino — Hanyu EOI",
+  "short_name": "Hanyu EOI",
+  "description": "Temario de chino mandarín, repaso de vocabulario con repetición espaciada (SRS) y práctica de trazos sin conexión.",
+  "lang": "es-ES",
+  "dir": "ltr",
+  "start_url": "/hanyu-eoi/",
+  "scope": "/hanyu-eoi/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#3451b2",
+  "icons": [
+    {
+      "src": "/hanyu-eoi/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/hanyu-eoi/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/hanyu-eoi/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Repasar vocabulario (SRS)",
+      "short_name": "Repaso SRS",
+      "description": "Abrir tarjetas de vocabulario y escritura de trazos",
+      "url": "/hanyu-eoi/repaso/",
+      "icons": [
+        {
+          "src": "/hanyu-eoi/pwa-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Temario de lecciones",
+      "short_name": "Lecciones",
+      "description": "Consultar apuntes y diálogos por tema",
+      "url": "/hanyu-eoi/lecciones/",
+      "icons": [
+        {
+          "src": "/hanyu-eoi/pwa-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

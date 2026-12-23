@@ -9,6 +9,9 @@ hero:
     - theme: brand
       text: Ir al temario
       link: /lecciones/
+    - theme: alt
+      text: Repasar vocabulario (SRS)
+      link: /repaso/
 
 features:
   - icon: 📚
@@ -20,8 +23,16 @@ features:
   - icon: 🔎
     title: Búsqueda Rápida
     details: Encuentra cualquier palabra o regla al instante con el buscador local.
+  - icon: 🧠
+    title: Repaso SRS y Trazos
+    details: Tarjetas con repetición espaciada, modo reconocimiento y escritura con Hanzi Writer, también sin conexión.
+    link: /repaso/
 ---
 
 ## 📖 Lecciones
 
 Consulta el [temario completo](/lecciones/) con todas las lecciones.
+
+## 🧠 Repaso
+
+Repasa el vocabulario con [tarjetas de repetición espaciada](/repaso/) y practica la escritura de los caracteres.

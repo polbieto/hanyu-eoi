@@ -36,7 +36,8 @@ const EXCLUDED_SELECTOR = [
   '.VPLocalSearchBox',
   '#localsearch-list',
   '.DocSearch',
-  '.vp-stroke-backdrop'
+  '.vp-stroke-backdrop',
+  '.srs-writer'
 ].join(', ')
 
 const { isDark } = useData()
