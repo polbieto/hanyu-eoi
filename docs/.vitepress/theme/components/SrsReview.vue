@@ -28,6 +28,7 @@ const {
   isHydrated,
   activeDeckStats,
   discardedCards,
+  snoozedCards,
   currentCard,
   currentCardState,
   currentRatingPreviews
@@ -189,8 +190,12 @@ function onWriterComplete(summary: WriterSummary) {
 }
 
 function rate(rating: SrsRating) {
-  if (!currentCard.value || !revealed.value) return
+  const card = currentCard.value
+  if (!card || !revealed.value) return
   store.rateCurrentCard(rating)
+  if (!isPracticeMode.value && (cardStates.value[card.id]?.snoozedUntil ?? 0) > Date.now()) {
+    showToast(`«${card.hanzi}» en pausa durante 3 días.`, true)
+  }
   sessionAnswered.value++
   presentation.value++
 }
@@ -242,7 +247,7 @@ function onNumberSetting(key: 'dailyNewLimit' | 'dailyReviewLimit', event: Event
 }
 
 function onToggleSetting(
-  key: 'autoPlayAudio' | 'showPinyinInWriting' | 'showOutlineInWriting',
+  key: 'autoPlayAudio' | 'showPinyinInWriting' | 'showOutlineInWriting' | 'randomNewAcrossTopics',
   event: Event
 ) {
   store.updateSettings({ [key]: (event.target as HTMLInputElement).checked })
@@ -258,12 +263,14 @@ function addMoreNew() {
 }
 
 function startPractice() {
-  store.startFreePractice(25)
+  store.startFreePractice()
+  sessionAnswered.value = 0
   presentation.value++
 }
 
 function backToSrs() {
   store.rebuildQueue()
+  sessionAnswered.value = 0
   presentation.value++
 }
 
@@ -531,6 +538,12 @@ function deckOptionLabel(name: string, stats: { activeTotal: number; dueReviewCo
       <span v-else class="srs-count is-practice">
         Práctica libre · quedan {{ sessionQueue.length }} (no afecta al SRS)
       </span>
+      <button v-if="!isPracticeMode && activeDeckStats.activeTotal" type="button" class="srs-link-btn" @click="startPractice">
+        Práctica libre del mazo ({{ activeDeckStats.activeTotal }})
+      </button>
+      <button v-if="isPracticeMode" type="button" class="srs-link-btn" @click="backToSrs">
+        Volver a la cola SRS
+      </button>
       <button
         v-if="undoSnapshot"
         type="button"
@@ -696,17 +709,6 @@ function deckOptionLabel(name: string, stats: { activeTotal: number; dueReviewCo
           >
             +10 nuevas hoy
           </button>
-          <button
-            v-if="activeDeckStats.activeTotal > 0"
-            type="button"
-            class="srs-secondary-btn"
-            @click="startPractice"
-          >
-            Práctica libre (25 al azar)
-          </button>
-          <button v-if="isPracticeMode" type="button" class="srs-secondary-btn" @click="backToSrs">
-            Volver a la cola SRS
-          </button>
         </div>
       </div>
     </section>
@@ -739,6 +741,10 @@ function deckOptionLabel(name: string, stats: { activeTotal: number; dueReviewCo
             />
           </label>
           <label class="srs-setting is-check">
+            <input type="checkbox" :checked="settings.randomNewAcrossTopics" @change="onToggleSetting('randomNewAcrossTopics', $event)" />
+            <span>Mezclar nuevas de todos los temas (sin seguir T0 → T1 → T2)</span>
+          </label>
+          <label class="srs-setting is-check">
             <input
               type="checkbox"
               :checked="settings.autoPlayAudio"
@@ -762,6 +768,11 @@ function deckOptionLabel(name: string, stats: { activeTotal: number; dueReviewCo
             />
             <span>Mostrar silueta guía al escribir</span>
           </label>
+          <p class="srs-hint">
+            Las nuevas se intercalan entre los repasos. Por defecto se barajan dentro de cada tema.
+            Si hay atraso, se repasan primero las que llevan menos días vencidas.
+            Para estudiar todo un tema o submazo sin gastar cupo, selecciónalo en «Mazo» y pulsa «Práctica libre del mazo».
+          </p>
           <p class="srs-hint">
             Atajos: <kbd>Espacio</kbd> mostrar / «Bien», <kbd>1</kbd>–<kbd>4</kbd> valorar,
             <kbd>P</kbd> audio. El día de estudio cambia a las 04:00.
@@ -802,6 +813,20 @@ function deckOptionLabel(name: string, stats: { activeTotal: number; dueReviewCo
           <button type="button" class="srs-danger-link" @click="resetProgress">
             Reiniciar todo el progreso
           </button>
+        </div>
+      </details>
+
+      <details class="srs-panel">
+        <summary>Tarjetas en pausa ({{ snoozedCards.length }})</summary>
+        <div class="srs-panel-body">
+          <p class="srs-hint">Tres «Otra vez» seguidos en el SRS pausan la tarjeta durante 3 días. En práctica libre no se cuentan los fallos.</p>
+          <ul v-if="snoozedCards.length" class="srs-discarded-list">
+            <li v-for="card in snoozedCards" :key="card.id">
+              <span lang="zh-CN">{{ card.hanzi }}</span>
+              <span class="srs-discarded-info">{{ card.meaning }}</span>
+              <button type="button" class="srs-link-btn" @click="store.wakeCard(card.id)">Reactivar</button>
+            </li>
+          </ul>
         </div>
       </details>
 

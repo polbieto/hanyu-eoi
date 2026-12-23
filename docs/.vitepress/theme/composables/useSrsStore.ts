@@ -16,12 +16,15 @@ export interface CardSrsState {
   lastReviewedAt: number
   lapses: number
   totalReviews: number
+  consecutiveFailures?: number
+  snoozedUntil?: number
   discarded?: boolean
   discardedAt?: number
 }
 
 export interface SrsSettings {
   dailyNewLimit: number
+  randomNewAcrossTopics: boolean
   dailyReviewLimit: number
   autoPlayAudio: boolean
   showPinyinInWriting: boolean
@@ -80,6 +83,7 @@ const MAX_INTERVAL_DAYS = 3650
 
 const DEFAULT_SETTINGS: SrsSettings = {
   dailyNewLimit: 20,
+  randomNewAcrossTopics: false,
   dailyReviewLimit: 100,
   autoPlayAudio: true,
   showPinyinInWriting: true,
@@ -196,6 +200,10 @@ function sanitizeCardState(raw: unknown): CardSrsState | null {
   if (typeof r.lapseBaseDays === 'number' && Number.isFinite(r.lapseBaseDays)) {
     state.lapseBaseDays = clampInt(r.lapseBaseDays, 1, MAX_INTERVAL_DAYS, 1)
   }
+  state.consecutiveFailures = clampInt(r.consecutiveFailures, 0, 2, 0)
+  if (typeof r.snoozedUntil === 'number' && Number.isFinite(r.snoozedUntil)) {
+    state.snoozedUntil = r.snoozedUntil
+  }
   if (r.discarded === true) {
     state.discarded = true
     state.discardedAt =
@@ -216,6 +224,23 @@ export function computeRatingOutcome(
   current: CardSrsState | undefined,
   rating: SrsRating,
   now = Date.now()
+): RatingOutcome {
+  const outcome = scheduleRating(current, rating, now)
+  const failures = rating === 'again' ? (current?.consecutiveFailures ?? 0) + 1 : 0
+  outcome.nextState.consecutiveFailures = failures >= 3 ? 0 : failures
+  delete outcome.nextState.snoozedUntil
+  if (failures >= 3) {
+    outcome.nextState.snoozedUntil = now + 3 * DAY_MS
+    outcome.requeueOffset = null
+    outcome.intervalLabel = 'pausa de 3 d'
+  }
+  return outcome
+}
+
+function scheduleRating(
+  current: CardSrsState | undefined,
+  rating: SrsRating,
+  now: number
 ): RatingOutcome {
   const base: CardSrsState = current
     ? { ...current }
@@ -484,6 +509,28 @@ export function computeRatingOutcome(
   }
 }
 
+function shuffle<T>(items: T[]): T[] {
+  for (let i = items.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[items[i], items[j]] = [items[j], items[i]]
+  }
+  return items
+}
+
+function wordsBeforeCharacters(cards: AnkiCard[]): string[] {
+  const lastWord = new Map<string, number>()
+  cards.forEach(({ hanziChars }, i) => {
+    if (hanziChars.length > 1) {
+      for (const ch of hanziChars) lastWord.set(ch, i)
+    }
+  })
+  // Solo se desplaza el carácter que aún tenga una palabra pendiente.
+  const position = (card: AnkiCard, i: number) =>
+    Math.max(i, (lastWord.get(card.hanzi) ?? -1) + 0.5)
+  return cards.map((card, i) => ({ id: card.id, pos: position(card, i) }))
+    .sort((a, b) => a.pos - b.pos).map(({ id }) => id)
+}
+
 export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
   const cardById = new Map<string, AnkiCard>(allCards.map((c) => [c.id, c]))
 
@@ -494,6 +541,7 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
   const isPracticeMode = ref(false)
   const undoSnapshot = ref<UndoSnapshot | null>(null)
   const isHydrated = ref(false)
+  const queueTime = ref(Date.now())
 
   const validDeckFilters = computed(() => {
     const valid = new Set<string>(['ALL'])
@@ -541,6 +589,7 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
 
     const rawSettings = (obj.settings ?? {}) as Record<string, unknown>
     const loadedSettings: SrsSettings = {
+      randomNewAcrossTopics: rawSettings.randomNewAcrossTopics === true,
       dailyNewLimit: clampInt(
         rawSettings.dailyNewLimit,
         0,
@@ -613,30 +662,37 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
   function rebuildQueue(now = Date.now()) {
     ensureTodayLog(now)
     isPracticeMode.value = false
+    undoSnapshot.value = null
+    queueTime.value = now
 
     const filter = settings.value.deckFilter
     const states = cardStates.value
 
-    const learningIds: { id: string; dueAt: number }[] = []
-    const dueReviewIds: { id: string; dueAt: number }[] = []
-    const newIds: string[] = []
+    const learning: AnkiCard[] = []
+    const reviews: AnkiCard[] = []
+    const fresh: AnkiCard[] = []
 
-    for (const card of allCards) {
+    for (const card of cardById.values()) {
       if (!matchesDeckFilter(card, filter)) continue
       const st = states[card.id]
-      if (st?.discarded) continue
+      if (st?.discarded || (st?.snoozedUntil ?? 0) > now) continue
 
       if (!st || st.status === 'new') {
-        newIds.push(card.id)
+        fresh.push(card)
       } else if (st.status === 'learning' || st.status === 'relearning') {
-        learningIds.push({ id: card.id, dueAt: st.dueAt })
+        learning.push(card)
       } else if (st.status === 'review' && st.dueAt <= now) {
-        dueReviewIds.push({ id: card.id, dueAt: st.dueAt })
+        reviews.push(card)
       }
     }
 
-    learningIds.sort((a, b) => a.dueAt - b.dueAt)
-    dueReviewIds.sort((a, b) => a.dueAt - b.dueAt)
+    learning.sort((a, b) => states[a.id].dueAt - states[b.id].dueAt)
+    const daysLate = (card: AnkiCard) => Math.floor((now - states[card.id].dueAt) / DAY_MS)
+    shuffle(reviews).sort((a, b) => daysLate(a) - daysLate(b))
+    shuffle(fresh)
+    if (!settings.value.randomNewAcrossTopics) {
+      fresh.sort((a, b) => a.temaCode.localeCompare(b.temaCode, 'es', { numeric: true }))
+    }
 
     const remainingReviewQuota = Math.max(
       0,
@@ -649,17 +705,16 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
         dailyLog.value.newCardIds.length
     )
 
-    const selectedReviews = dueReviewIds
-      .slice(0, remainingReviewQuota)
-      .map((item) => item.id)
-    const selectedNew = newIds.slice(0, remainingNewQuota)
-
-    // Aprendizaje pendiente -> repasos vencidos -> nuevas tarjetas en orden del temario
-    sessionQueue.value = [
-      ...learningIds.map((item) => item.id),
-      ...selectedReviews,
-      ...selectedNew
-    ]
+    const pending = learning.concat(reviews.slice(0, remainingReviewQuota))
+    const newCards = fresh.slice(0, remainingNewQuota)
+    const mixed: AnkiCard[] = []
+    let cursor = 0
+    newCards.forEach((card, i) => {
+      const gapEnd = Math.round((i + 1) * pending.length / (newCards.length + 1))
+      mixed.push(...pending.slice(cursor, gapEnd), card)
+      cursor = gapEnd
+    })
+    sessionQueue.value = wordsBeforeCharacters(mixed.concat(pending.slice(cursor)))
   }
 
   function hydrateFromStorage() {
@@ -681,10 +736,11 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
     rebuildQueue()
   }
 
-  function getDeckStats(filter: string, now = Date.now()): DeckStatsSummary {
+  function getDeckStats(filter: string, now = queueTime.value): DeckStatsSummary {
     const states = cardStates.value
     let totalInDeck = 0
     let discardedCount = 0
+    let snoozedCount = 0
     let dueReviewCount = 0
     let learningCount = 0
     let unseenNewCount = 0
@@ -696,6 +752,10 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
       const st = states[card.id]
       if (st?.discarded) {
         discardedCount++
+        continue
+      }
+      if ((st?.snoozedUntil ?? 0) > now) {
+        snoozedCount++
         continue
       }
       if (!st || st.status === 'new') {
@@ -719,7 +779,7 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
 
     return {
       totalInDeck,
-      activeTotal: totalInDeck - discardedCount,
+      activeTotal: totalInDeck - discardedCount - snoozedCount,
       discardedCount,
       dueReviewCount,
       learningCount,
@@ -732,6 +792,20 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
   const activeDeckStats = computed(() => getDeckStats(settings.value.deckFilter))
 
   const globalStats = computed(() => getDeckStats('ALL'))
+
+  const snoozedCards = computed(() => allCards.filter((card) => {
+    const st = cardStates.value[card.id]
+    return !st?.discarded && (st?.snoozedUntil ?? 0) > queueTime.value
+  }))
+
+  function wakeCard(id: string) {
+    const st = cardStates.value[id]
+    if (!st?.snoozedUntil) return
+    delete st.snoozedUntil
+    undoSnapshot.value = null
+    persistToStorage()
+    if (!isPracticeMode.value) rebuildQueue()
+  }
 
   const discardedCards = computed(() => {
     const list: { card: AnkiCard; discardedAt: number }[] = []
@@ -772,7 +846,7 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
     if (!card) return
 
     const now = Date.now()
-    ensureTodayLog(now)
+    if (!isPracticeMode.value) ensureTodayLog(now)
 
     const prevState = cardStates.value[card.id]
       ? { ...cardStates.value[card.id] }
@@ -915,6 +989,7 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
   }
 
   function updateSettings(patch: Partial<SrsSettings>) {
+    const prevRandom = settings.value.randomNewAcrossTopics
     const prevFilter = settings.value.deckFilter
     const prevNewLimit = settings.value.dailyNewLimit
     const prevRevLimit = settings.value.dailyReviewLimit
@@ -936,11 +1011,13 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
 
     if (
       settings.value.deckFilter !== prevFilter ||
+      settings.value.randomNewAcrossTopics !== prevRandom ||
       settings.value.dailyNewLimit !== prevNewLimit ||
       settings.value.dailyReviewLimit !== prevRevLimit
     ) {
       undoSnapshot.value = null
-      rebuildQueue()
+      if (!isPracticeMode.value) rebuildQueue()
+      else if (settings.value.deckFilter !== prevFilter) startFreePractice()
     }
   }
 
@@ -951,23 +1028,18 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
     rebuildQueue()
   }
 
-  function startFreePractice(maxCards = 25) {
+  function startFreePractice() {
     const filter = settings.value.deckFilter
-    const pool = allCards
-      .filter((c) => matchesDeckFilter(c, filter) && !cardStates.value[c.id]?.discarded)
-      .map((c) => c.id)
-
-    // Barajado Fisher-Yates para práctica libre sin alterar intervalos SRS
-    for (let i = pool.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1))
-      const tmp = pool[i]
-      pool[i] = pool[j]
-      pool[j] = tmp
-    }
+    queueTime.value = Date.now()
+    const pool = [...cardById.values()].filter((card) => {
+      const st = cardStates.value[card.id]
+      return matchesDeckFilter(card, filter) && !st?.discarded &&
+        (st?.snoozedUntil ?? 0) <= queueTime.value
+    })
 
     isPracticeMode.value = true
     undoSnapshot.value = null
-    sessionQueue.value = pool.slice(0, maxCards)
+    sessionQueue.value = wordsBeforeCharacters(shuffle(pool))
   }
 
   function exportProgressJson(): string {
@@ -1043,6 +1115,8 @@ export function useSrsStore(allCards: AnkiCard[], temas: AnkiTemaInfo[]) {
     activeDeckStats,
     globalStats,
     discardedCards,
+    snoozedCards,
+    wakeCard,
     currentCardId,
     currentCard,
     currentCardState,
