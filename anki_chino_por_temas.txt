@@ -1,0 +1,367 @@
+#separator:semicolon
+#html:true
+#deck column:3
+普通话;<b>Pǔtōnghuà</b><br>mandarín estándar<br><i>她说普通话</i>;Chino::T0::Aula y aprendizaje
+汉字;<b>Hànzì</b><br>carácter chino<br><i>我写汉字，他也写汉字。</i>;Chino::T0::Aula y aprendizaje
+读;<b>dú</b><br>leer (en voz alta)<br><i>你读。</i>;Chino::T0::Aula y aprendizaje
+说;<b>shuō</b><br>hablar / decir<br><i>我说，你们听。</i>;Chino::T0::Aula y aprendizaje
+听;<b>tīng</b><br>escuchar<br><i>我说，你们听。</i>;Chino::T0::Aula y aprendizaje
+写;<b>xiě</b><br>escribir<br><i>我写汉字，他也写汉字。</i>;Chino::T0::Aula y aprendizaje
+看;<b>kàn</b><br>mirar / ver / leer<br><i>看黑板！</i>;Chino::T0::Aula y aprendizaje
+上课;<b>shàng kè</b><br>empezar la clase / asistir a clase<br><i>上课！</i>;Chino::T0::Aula y aprendizaje
+下课;<b>xià kè</b><br>terminar la clase<br><i>下课！</i>;Chino::T0::Aula y aprendizaje
+到;<b>dào</b><br>llegar / ¡presente! (al pasar lista)<br><i>到！</i>;Chino::T0::Aula y aprendizaje
+开始;<b>kāishǐ</b><br>empezar / comenzar<br><i>我们开始！</i>;Chino::T0::Aula y aprendizaje
+再见;<b>zàijiàn</b><br>adiós / hasta luego<br><i>谢谢，再见！</i>;Chino::T0::Aula y aprendizaje
+欢迎;<b>huānyíng</b><br>dar la bienvenida / bienvenido<br><i>欢迎你！</i>;Chino::T0::Aula y aprendizaje
+休息;<b>xiūxi</b><br>descansar<br><i>休息一下</i>;Chino::T0::Aula y aprendizaje
+懂;<b>dǒng</b><br>entender / comprender<br><i>你懂不懂？</i>;Chino::T0::Aula y aprendizaje
+问题;<b>wèntí</b><br>pregunta / problema<br><i>老师，我有一个问题。</i>;Chino::T0::Aula y aprendizaje
+对;<b>duì</b><br>correcto<br><i>不对</i>;Chino::T0::Aula y aprendizaje
+错;<b>cuò</b><br>incorrecto / equivocado<br><i>不错</i>;Chino::T0::Aula y aprendizaje
+跟;<b>gēn</b><br>con / siguiendo a<br><i>跟我读</i>;Chino::T0::Aula y aprendizaje
+再;<b>zài</b><br>de nuevo / otra vez (acción futura)<br><i>请再说一次。</i>;Chino::T0::Aula y aprendizaje
+次;<b>cì</b><br>vez (clasificador)<br><i>请再说一次。</i>;Chino::T0::Aula y aprendizaje
+努力;<b>nǔlì</b><br>esforzarse / trabajador<br><i>汉语很难，我们很努力。</i>;Chino::T0::Aula y aprendizaje
+大学;<b>dàxué</b><br>universidad<br><i>我上午去大学，下午去办公室。</i>;Chino::T0::Aula y aprendizaje
+银行;<b>yínháng</b><br>banco<br><i>明天我去银行。</i>;Chino::T0::Aula y aprendizaje
+门;<b>mén</b><br>puerta<br><i>开门</i>;Chino::T0::Aula y aprendizaje
+是;<b>shì</b><br>ser<br><i>我是学生。</i>;Chino::T0::Gramática y adjetivos
+有;<b>yǒu</b><br>tener / haber<br><i>有问题吗？</i>;Chino::T0::Gramática y adjetivos
+没有;<b>méiyǒu</b><br>no tener / no haber<br><i>我没有问题。</i>;Chino::T0::Gramática y adjetivos
+来;<b>lái</b><br>venir<br><i>明天你来吗？</i>;Chino::T0::Gramática y adjetivos
+去;<b>qù</b><br>ir<br><i>你去教室吗？</i>;Chino::T0::Gramática y adjetivos
+要;<b>yào</b><br>querer / pedir<br><i>我要咖啡。</i>;Chino::T0::Gramática y adjetivos
+不;<b>bù</b><br>no (negación general)<br><i>汉语不难。</i>;Chino::T0::Gramática y adjetivos
+很;<b>hěn</b><br>muy (enlace ante adjetivos)<br><i>老师很好。</i>;Chino::T0::Gramática y adjetivos
+非常;<b>fēicháng</b><br>muchísimo / muy<br><i>妈妈非常忙。</i>;Chino::T0::Gramática y adjetivos
+也;<b>yě</b><br>también<br><i>我也很好。</i>;Chino::T0::Gramática y adjetivos
+都;<b>dōu</b><br>todos / ambos<br><i>我爸爸妈妈都很好。</i>;Chino::T0::Gramática y adjetivos
+吗;<b>ma</b><br>partícula interrogativa (preguntas de sí o no)<br><i>你好吗？</i>;Chino::T0::Gramática y adjetivos
+呢;<b>ne</b><br>¿y...? (partícula de pregunta recíproca)<br><i>我很好，你呢？</i>;Chino::T0::Gramática y adjetivos
+了;<b>le</b><br>partícula de cambio o acción completada<br><i>妈妈来了</i>;Chino::T0::Gramática y adjetivos
+个;<b>gè</b><br>clasificador general de personas y cosas<br><i>我有一个问题。</i>;Chino::T0::Gramática y adjetivos
+和;<b>hé</b><br>y (une sustantivos o pronombres)<br><i>我要饺子和包子。</i>;Chino::T0::Gramática y adjetivos
+一下;<b>yīxià</b><br>un momento / un poco (suaviza el verbo)<br><i>我们认识一下！</i>;Chino::T0::Gramática y adjetivos
+好;<b>hǎo</b><br>bien / bueno<br><i>老师很好。</i>;Chino::T0::Gramática y adjetivos
+难;<b>nán</b><br>difícil<br><i>汉语不难。</i>;Chino::T0::Gramática y adjetivos
+忙;<b>máng</b><br>ocupado/a<br><i>你忙吗？</i>;Chino::T0::Gramática y adjetivos
+累;<b>lèi</b><br>cansado/a<br><i>我很累</i>;Chino::T0::Gramática y adjetivos
+冷;<b>lěng</b><br>frío / tener frío<br><i>冷不冷？</i>;Chino::T0::Gramática y adjetivos
+热;<b>rè</b><br>caliente / tener calor<br><i>热茶很好喝。</i>;Chino::T0::Gramática y adjetivos
+大;<b>dà</b><br>grande<br><i>猫大吗？</i>;Chino::T0::Gramática y adjetivos
+小;<b>xiǎo</b><br>pequeño/a<br><i>猫不大，猫很小。</i>;Chino::T0::Gramática y adjetivos
+新;<b>xīn</b><br>nuevo/a<br><i>新老师</i>;Chino::T0::Gramática y adjetivos
+贵;<b>guì</b><br>caro/a<br><i>太贵了！</i>;Chino::T0::Gramática y adjetivos
+身体;<b>shēntǐ</b><br>cuerpo / salud<br><i>身体很好</i>;Chino::T0::Gramática y adjetivos
+吃;<b>chī</b><br>comer<br><i>我不吃肉</i>;Chino::T0::Comida y colores
+吃饭;<b>chīfàn</b><br>comer (tomar una comida)<br><i>我们吃饭</i>;Chino::T0::Comida y colores
+喝;<b>hē</b><br>beber / tomar<br><i>我们都喝咖啡。</i>;Chino::T0::Comida y colores
+好吃;<b>hǎochī</b><br>rico / delicioso (comida)<br><i>牛肉很好吃，热茶很好喝。</i>;Chino::T0::Comida y colores
+好喝;<b>hǎohē</b><br>rico / sabroso (bebida)<br><i>牛肉很好吃，热茶很好喝。</i>;Chino::T0::Comida y colores
+茶;<b>chá</b><br>té<br><i>你喝茶吗？</i>;Chino::T0::Comida y colores
+咖啡;<b>kāfēi</b><br>café<br><i>我要咖啡。</i>;Chino::T0::Comida y colores
+水;<b>shuǐ</b><br>agua<br><i>喝水</i>;Chino::T0::Comida y colores
+杯子;<b>bēizi</b><br>vaso / taza<br><i>我有一个本子和一个杯子。</i>;Chino::T0::Comida y colores
+包子;<b>bāozi</b><br>bollo relleno al vapor (baozi)<br><i>我要饺子和包子。</i>;Chino::T0::Comida y colores
+饺子;<b>jiǎozi</b><br>empanadilla china (jiaozi)<br><i>我要饺子和包子。</i>;Chino::T0::Comida y colores
+牛肉;<b>niúròu</b><br>carne de ternera<br><i>牛肉很好吃，热茶很好喝。</i>;Chino::T0::Comida y colores
+颜色;<b>yánsè</b><br>color<br><i>什么颜色？</i>;Chino::T0::Comida y colores
+白;<b>bái</b><br>blanco<br><i>白猫</i>;Chino::T0::Comida y colores
+黑;<b>hēi</b><br>negro<br><i>黑笔</i>;Chino::T0::Comida y colores
+红;<b>hóng</b><br>rojo<br><i>我有红笔，我没有蓝笔。</i>;Chino::T0::Comida y colores
+蓝;<b>lán</b><br>azul<br><i>我有红笔，我没有蓝笔。</i>;Chino::T0::Comida y colores
+你好;<b>nǐ hǎo</b><br>hola<br><i>你好！请进，请坐。</i>;Chino::T1::Saludos y cortesía
+早;<b>zǎo</b><br>temprano / ¡buenos días! (coloquial)<br><i>早！</i>;Chino::T1::Saludos y cortesía
+早上;<b>zǎoshang</b><br>mañana temprano (al amanecer)<br><i>早上好！</i>;Chino::T1::Saludos y cortesía
+上午;<b>shàngwǔ</b><br>la mañana (antes del mediodía)<br><i>老师，上午好！</i>;Chino::T1::Saludos y cortesía
+中午;<b>zhōngwǔ</b><br>mediodía<br><i>中午好</i>;Chino::T1::Saludos y cortesía
+下午;<b>xiàwǔ</b><br>la tarde (después del mediodía)<br><i>下午好！你好吗？</i>;Chino::T1::Saludos y cortesía
+晚上;<b>wǎnshang</b><br>noche / tarde-noche<br><i>晚上好！</i>;Chino::T1::Saludos y cortesía
+见;<b>jiàn</b><br>ver / nos vemos (en despedidas)<br><i>下个星期见！</i>;Chino::T1::Saludos y cortesía
+高兴;<b>gāoxìng</b><br>contento/a / encantado/a<br><i>认识您很高兴！</i>;Chino::T1::Saludos y cortesía
+谢谢;<b>xièxie</b><br>gracias<br><i>谢谢你！——不客气。</i>;Chino::T1::Saludos y cortesía
+不客气;<b>bù kèqi</b><br>de nada / no hay de qué<br><i>谢谢你！——不客气。</i>;Chino::T1::Saludos y cortesía
+不用谢;<b>bù yòng xiè</b><br>de nada (no hace falta agradecer)<br><i>不用谢！</i>;Chino::T1::Saludos y cortesía
+不用;<b>bù yòng</b><br>no hace falta / no es necesario<br><i>不用说，我们是朋友。</i>;Chino::T1::Saludos y cortesía
+请;<b>qǐng</b><br>por favor / invitar<br><i>你好！请进，请坐。</i>;Chino::T1::Saludos y cortesía
+请问;<b>qǐngwèn</b><br>disculpe, una pregunta...<br><i>请问，老师您贵姓？</i>;Chino::T1::Saludos y cortesía
+进;<b>jìn</b><br>entrar / pasar<br><i>请进！</i>;Chino::T1::Saludos y cortesía
+坐;<b>zuò</b><br>sentarse<br><i>他坐在我右边。</i>;Chino::T1::Saludos y cortesía
+对不起;<b>duìbuqǐ</b><br>lo siento / disculpe<br><i>老师，对不起！</i>;Chino::T1::Saludos y cortesía
+没关系;<b>méi guānxi</b><br>no pasa nada / no importa<br><i>对不起！——没关系。</i>;Chino::T1::Saludos y cortesía
+不好意思;<b>bù hǎo yìsi</b><br>disculpa / perdón (al interrumpir o pedir algo)<br><i>不好意思，打扰一下！</i>;Chino::T1::Saludos y cortesía
+打扰;<b>dǎrǎo</b><br>molestar / interrumpir<br><i>不好意思，打扰一下！</i>;Chino::T1::Saludos y cortesía
+麻烦;<b>máfan</b><br>molestar (pidiendo un favor) / engorroso<br><i>麻烦您了，谢谢！</i>;Chino::T1::Saludos y cortesía
+抱歉;<b>bàoqiàn</b><br>sentirlo mucho / lamentarlo (formal)<br><i>很抱歉！</i>;Chino::T1::Saludos y cortesía
+着急;<b>zháojí</b><br>tener prisa / ponerse nervioso<br><i>请进，请坐，不用着急。</i>;Chino::T1::Saludos y cortesía
+哪里;<b>nǎlǐ</b><br>¡qué va! (modestia ante elogio) / ¿dónde?<br><i>哪里，我的法语不太好。</i>;Chino::T1::Saludos y cortesía
+真的吗;<b>zhēn de ma</b><br>¿en serio? / ¿de verdad?<br><i>真的吗？</i>;Chino::T1::Saludos y cortesía
+棒;<b>bàng</b><br>genial / estupendo<br><i>你会说三种语言，真棒！</i>;Chino::T1::Saludos y cortesía
+我;<b>wǒ</b><br>yo<br><i>我是留学生。</i>;Chino::T1::Personas e idiomas
+你;<b>nǐ</b><br>tú<br><i>你是哪国人？</i>;Chino::T1::Personas e idiomas
+您;<b>nín</b><br>usted (tratamiento de respeto)<br><i>老师，您好！</i>;Chino::T1::Personas e idiomas
+他;<b>tā</b><br>él<br><i>他是我的同学</i>;Chino::T1::Personas e idiomas
+她;<b>tā</b><br>ella<br><i>她是谁？</i>;Chino::T1::Personas e idiomas
+我们;<b>wǒmen</b><br>nosotros / nosotras<br><i>我们都不是老师。</i>;Chino::T1::Personas e idiomas
+咱们;<b>zánmen</b><br>nosotros/as (inclusivo: incluye al oyente)<br><i>咱们一起吃午饭吧！</i>;Chino::T1::Personas e idiomas
+你们;<b>nǐmen</b><br>vosotros / ustedes<br><i>你们都是学生吗？</i>;Chino::T1::Personas e idiomas
+他们;<b>tāmen</b><br>ellos / ellas<br><i>他们不都是老师。</i>;Chino::T1::Personas e idiomas
+自己;<b>zìjǐ</b><br>uno mismo / propio<br><i>我介绍一下我自己</i>;Chino::T1::Personas e idiomas
+大家;<b>dàjiā</b><br>todos / todo el mundo<br><i>大家好！</i>;Chino::T1::Personas e idiomas
+人;<b>rén</b><br>persona / ciudadano de<br><i>你是哪国人？</i>;Chino::T1::Personas e idiomas
+叫;<b>jiào</b><br>llamarse / llamar<br><i>你叫什么名字？</i>;Chino::T1::Personas e idiomas
+姓;<b>xìng</b><br>apellidarse / apellido<br><i>你姓什么？</i>;Chino::T1::Personas e idiomas
+贵姓;<b>guìxìng</b><br>su apellido (fórmula cortés con 您)<br><i>老师，您贵姓？</i>;Chino::T1::Personas e idiomas
+名字;<b>míngzi</b><br>nombre<br><i>你有中文名字吗？</i>;Chino::T1::Personas e idiomas
+介绍;<b>jièshào</b><br>presentar / presentación<br><i>我介绍一下儿</i>;Chino::T1::Personas e idiomas
+认识;<b>rènshi</b><br>conocer / reconocer (personas, caracteres)<br><i>你认识他吗？</i>;Chino::T1::Personas e idiomas
+知道;<b>zhīdào</b><br>saber (un dato o hecho)<br><i>我不知道。</i>;Chino::T1::Personas e idiomas
+先生;<b>xiānsheng</b><br>señor (Sr.)<br><i>李先生好！</i>;Chino::T1::Personas e idiomas
+女士;<b>nǚshì</b><br>señora / dama (formal)<br><i>王女士是老师</i>;Chino::T1::Personas e idiomas
+小姐;<b>xiǎojiě</b><br>señorita<br><i>王小姐好！</i>;Chino::T1::Personas e idiomas
+朋友;<b>péngyou</b><br>amigo/a<br><i>这是我朋友，他是记者。</i>;Chino::T1::Personas e idiomas
+同学;<b>tóngxué</b><br>compañero/a de clase<br><i>他是我的同学</i>;Chino::T1::Personas e idiomas
+留学生;<b>liúxuéshēng</b><br>estudiante extranjero / de intercambio<br><i>我是留学生。</i>;Chino::T1::Personas e idiomas
+男生;<b>nánshēng</b><br>chico / alumno varón<br><i>他们不都是男生。</i>;Chino::T1::Personas e idiomas
+国;<b>guó</b><br>país / nación<br><i>你是哪国人？</i>;Chino::T1::Personas e idiomas
+国家;<b>guójiā</b><br>país / Estado<br><i>这是什么国家？</i>;Chino::T1::Personas e idiomas
+语言;<b>yǔyán</b><br>idioma / lengua<br><i>你会说什么语言？</i>;Chino::T1::Personas e idiomas
+外语;<b>wàiyǔ</b><br>lengua extranjera<br><i>她是外语老师吗？</i>;Chino::T1::Personas e idiomas
+汉语;<b>Hànyǔ</b><br>idioma chino (mandarín hablado)<br><i>我会说一点儿汉语。</i>;Chino::T1::Personas e idiomas
+中文;<b>Zhōngwén</b><br>idioma chino (escrito y general)<br><i>我学习中文。</i>;Chino::T1::Personas e idiomas
+零;<b>líng</b><br>cero (0)<br><i>我的房间号码是幺零三。</i>;Chino::T1::Números y objetos
+一;<b>yī</b><br>uno (1)<br><i>有一个。</i>;Chino::T1::Números y objetos
+二;<b>èr</b><br>dos (2)<br><i>我二十五岁。</i>;Chino::T1::Números y objetos
+三;<b>sān</b><br>tres (3)<br><i>我的房间号码是幺零三。</i>;Chino::T1::Números y objetos
+四;<b>sì</b><br>cuatro (4)<br><i>星期四见！</i>;Chino::T1::Números y objetos
+五;<b>wǔ</b><br>cinco (5)<br><i>我二十五岁。</i>;Chino::T1::Números y objetos
+六;<b>liù</b><br>seis (6)<br><i>我家有六口人</i>;Chino::T1::Números y objetos
+七;<b>qī</b><br>siete (7)<br><i>他今年七十一岁，我奶奶六十九岁。</i>;Chino::T1::Números y objetos
+八;<b>bā</b><br>ocho (8)<br><i>她今年八十岁。</i>;Chino::T1::Números y objetos
+九;<b>jiǔ</b><br>nueve (9)<br><i>我奶奶六十九岁。</i>;Chino::T1::Números y objetos
+十;<b>shí</b><br>diez (10)<br><i>我今年八十岁。</i>;Chino::T1::Números y objetos
+百;<b>bǎi</b><br>cien (100)<br><i>一百</i>;Chino::T1::Números y objetos
+两;<b>liǎng</b><br>dos (delante de clasificador)<br><i>我妹妹两岁。</i>;Chino::T1::Números y objetos
+幺;<b>yāo</b><br>uno (al leer teléfonos, habitaciones o códigos)<br><i>我的房间号码是幺零三。</i>;Chino::T1::Números y objetos
+几;<b>jǐ</b><br>¿cuántos? (cantidades pequeñas, menos de 10)<br><i>她几岁？</i>;Chino::T1::Números y objetos
+多少;<b>duōshao</b><br>¿cuánto / cuántos / cuál (número)?<br><i>你的手机号码是多少？</i>;Chino::T1::Números y objetos
+岁;<b>suì</b><br>año(s) de edad<br><i>我二十五岁。</i>;Chino::T1::Números y objetos
+多大;<b>duō dà</b><br>¿cuántos años? / ¿qué edad?<br><i>你今年多大？</i>;Chino::T1::Números y objetos
+年纪;<b>niánjì</b><br>edad (cortés, para personas mayores)<br><i>您多大年纪？</i>;Chino::T1::Números y objetos
+电话;<b>diànhuà</b><br>teléfono<br><i>晚上我给你打电话。</i>;Chino::T1::Números y objetos
+手机;<b>shǒujī</b><br>teléfono móvil<br><i>那是你的手机吗？</i>;Chino::T1::Números y objetos
+号码;<b>hàomǎ</b><br>número (de teléfono, habitación o código)<br><i>你的手机号码是多少？</i>;Chino::T1::Números y objetos
+打电话;<b>dǎ diànhuà</b><br>llamar por teléfono<br><i>晚上我给你打电话。</i>;Chino::T1::Números y objetos
+给;<b>gěi</b><br>a / para (destinatario), dar<br><i>晚上我给你打电话。</i>;Chino::T1::Números y objetos
+书;<b>shū</b><br>libro<br><i>这是我的书。</i>;Chino::T1::Números y objetos
+课本;<b>kèběn</b><br>libro de texto / manual<br><i>这是汉语课本</i>;Chino::T1::Números y objetos
+词典;<b>cídiǎn</b><br>diccionario<br><i>那是汉语词典。</i>;Chino::T1::Números y objetos
+本子;<b>běnzi</b><br>cuaderno / libreta<br><i>这是本子</i>;Chino::T1::Números y objetos
+纸;<b>zhǐ</b><br>papel<br><i>这是什么？——这是纸。</i>;Chino::T1::Números y objetos
+笔;<b>bǐ</b><br>bolígrafo / lápiz / pincel<br><i>这是谁的笔？</i>;Chino::T1::Números y objetos
+包;<b>bāo</b><br>bolso / bolsa<br><i>那是包</i>;Chino::T1::Números y objetos
+背包;<b>bēibāo</b><br>mochila<br><i>这是背包</i>;Chino::T1::Números y objetos
+桌子;<b>zhuōzi</b><br>mesa / escritorio<br><i>这是谁的桌子？</i>;Chino::T1::Números y objetos
+椅子;<b>yǐzi</b><br>silla<br><i>这是椅子</i>;Chino::T1::Números y objetos
+汽车;<b>qìchē</b><br>coche / automóvil<br><i>老师的汽车</i>;Chino::T1::Números y objetos
+学习;<b>xuéxí</b><br>estudiar / aprender<br><i>你学习什么专业？</i>;Chino::T1::Profesiones y estudios
+工作;<b>gōngzuò</b><br>trabajar / trabajo<br><i>你做什么工作？</i>;Chino::T1::Profesiones y estudios
+做;<b>zuò</b><br>hacer / dedicarse a<br><i>你做什么工作？</i>;Chino::T1::Profesiones y estudios
+当;<b>dāng</b><br>ser / ejercer como (una profesión)<br><i>我想当工程师。</i>;Chino::T1::Profesiones y estudios
+想;<b>xiǎng</b><br>querer / desear / pensar<br><i>我想当工程师。</i>;Chino::T1::Profesiones y estudios
+可以;<b>kěyǐ</b><br>poder / tener permiso<br><i>你们可以叫我潘老师。</i>;Chino::T1::Profesiones y estudios
+干什么;<b>gàn shénme</b><br>¿hacer qué? / ¿a qué dedicarse?<br><i>你是干什么的？</i>;Chino::T1::Profesiones y estudios
+专业;<b>zhuānyè</b><br>carrera / especialidad universitaria<br><i>你学习什么专业？</i>;Chino::T1::Profesiones y estudios
+老师;<b>lǎoshī</b><br>profesor/a<br><i>她是外语老师吗？</i>;Chino::T1::Profesiones y estudios
+教师;<b>jiàoshī</b><br>docente / profesor/a (profesión formal)<br><i>我是教师。</i>;Chino::T1::Profesiones y estudios
+教授;<b>jiàoshòu</b><br>catedrático/a / profesor/a universitario/a<br><i>他是教授</i>;Chino::T1::Profesiones y estudios
+学生;<b>xuéshēng</b><br>estudiante / alumno/a<br><i>我不工作，我是学生。</i>;Chino::T1::Profesiones y estudios
+医生;<b>yīshēng</b><br>médico/a<br><i>我是医生，在医院工作。</i>;Chino::T1::Profesiones y estudios
+护士;<b>hùshi</b><br>enfermero/a<br><i>护士在医院工作</i>;Chino::T1::Profesiones y estudios
+记者;<b>jìzhě</b><br>periodista<br><i>这是我朋友，他是记者。</i>;Chino::T1::Profesiones y estudios
+服务员;<b>fúwùyuán</b><br>camarero/a / personal de servicio<br><i>她是服务员</i>;Chino::T1::Profesiones y estudios
+售货员;<b>shòuhuòyuán</b><br>dependiente/a de tienda<br><i>我是售货员。</i>;Chino::T1::Profesiones y estudios
+律师;<b>lǜshī</b><br>abogado/a<br><i>我妈妈是律师。</i>;Chino::T1::Profesiones y estudios
+工程师;<b>gōngchéngshī</b><br>ingeniero/a<br><i>我想当工程师。</i>;Chino::T1::Profesiones y estudios
+经理;<b>jīnglǐ</b><br>gerente / director/a<br><i>经理在办公室工作</i>;Chino::T1::Profesiones y estudios
+医学;<b>yīxué</b><br>medicina (disciplina)<br><i>我学习医学专业。</i>;Chino::T1::Profesiones y estudios
+数学;<b>shùxué</b><br>matemáticas<br><i>我学习数学。</i>;Chino::T1::Profesiones y estudios
+文学;<b>wénxué</b><br>literatura<br><i>我学习文学</i>;Chino::T1::Profesiones y estudios
+音乐;<b>yīnyuè</b><br>música<br><i>他学习音乐</i>;Chino::T1::Profesiones y estudios
+历史;<b>lìshǐ</b><br>historia<br><i>我学习历史</i>;Chino::T1::Profesiones y estudios
+经济;<b>jīngjì</b><br>economía<br><i>她学习经济专业</i>;Chino::T1::Profesiones y estudios
+美术;<b>měishù</b><br>bellas artes / arte<br><i>我的专业是美术。</i>;Chino::T1::Profesiones y estudios
+地方;<b>dìfang</b><br>lugar / sitio<br><i>你在什么地方工作？</i>;Chino::T1::Lugares y ubicación
+学校;<b>xuéxiào</b><br>escuela / colegio<br><i>那是学校的大门。</i>;Chino::T1::Lugares y ubicación
+教室;<b>jiàoshì</b><br>aula / salón de clase<br><i>我在教室上课。</i>;Chino::T1::Lugares y ubicación
+图书馆;<b>túshūguǎn</b><br>biblioteca<br><i>他们常常在图书馆学习。</i>;Chino::T1::Lugares y ubicación
+宿舍;<b>sùshè</b><br>residencia de estudiantes / dormitorio<br><i>她住在学生宿舍。</i>;Chino::T1::Lugares y ubicación
+房间;<b>fángjiān</b><br>habitación / cuarto<br><i>你住多少号房间？</i>;Chino::T1::Lugares y ubicación
+书房;<b>shūfáng</b><br>estudio / despacho en casa<br><i>你家有书房吗？</i>;Chino::T1::Lugares y ubicación
+办公室;<b>bàngōngshì</b><br>oficina / despacho<br><i>我在办公室工作</i>;Chino::T1::Lugares y ubicación
+公司;<b>gōngsī</b><br>empresa / compañía<br><i>我们的公司有十个人，你们的公司呢？</i>;Chino::T1::Lugares y ubicación
+医院;<b>yīyuàn</b><br>hospital<br><i>我在医院工作。</i>;Chino::T1::Lugares y ubicación
+商店;<b>shāngdiàn</b><br>tienda / comercio<br><i>售货员在商店工作</i>;Chino::T1::Lugares y ubicación
+餐厅;<b>cāntīng</b><br>comedor / restaurante<br><i>请问，餐厅在哪儿？</i>;Chino::T1::Lugares y ubicación
+饭馆儿;<b>fànguǎnr</b><br>restaurante<br><i>服务员在饭馆儿工作</i>;Chino::T1::Lugares y ubicación
+咖啡馆;<b>kāfēiguǎn</b><br>cafetería<br><i>我在咖啡馆喝咖啡。</i>;Chino::T1::Lugares y ubicación
+公共汽车;<b>gōnggòng qìchē</b><br>autobús urbano<br><i>我们在哪儿上公共汽车？</i>;Chino::T1::Lugares y ubicación
+在;<b>zài</b><br>estar en / en (preposición de lugar)<br><i>你在哪儿工作？</i>;Chino::T1::Lugares y ubicación
+住;<b>zhù</b><br>vivir / residir<br><i>你住在哪儿？</i>;Chino::T1::Lugares y ubicación
+哪儿;<b>nǎr</b><br>¿dónde? / ¿adónde?<br><i>你在哪儿工作？</i>;Chino::T1::Lugares y ubicación
+这儿;<b>zhèr</b><br>aquí<br><i>我们在这儿</i>;Chino::T1::Lugares y ubicación
+那儿;<b>nàr</b><br>allí / allá<br><i>在那儿，就在你前面！</i>;Chino::T1::Lugares y ubicación
+上;<b>shàng</b><br>encima / arriba / subir a<br><i>你的书在桌子上。</i>;Chino::T1::Lugares y ubicación
+下;<b>xià</b><br>debajo / abajo / siguiente<br><i>下个星期见！</i>;Chino::T1::Lugares y ubicación
+前面;<b>qiánmiàn</b><br>delante / enfrente<br><i>在那儿，就在你前面！</i>;Chino::T1::Lugares y ubicación
+右边;<b>yòubiān</b><br>derecha / lado derecho<br><i>他坐在我右边。</i>;Chino::T1::Lugares y ubicación
+谁;<b>shéi</b><br>¿quién?<br><i>你知道他是谁吗？</i>;Chino::T1::Gramática y conectores
+哪;<b>nǎ</b><br>¿cuál? / ¿qué?<br><i>你是哪国人？</i>;Chino::T1::Gramática y conectores
+什么;<b>shénme</b><br>¿qué? / ¿cuál?<br><i>你做什么工作？</i>;Chino::T1::Gramática y conectores
+这;<b>zhè</b><br>este / esta / esto<br><i>这是什么？</i>;Chino::T1::Gramática y conectores
+那;<b>nà</b><br>ese / esa / aquel / aquello<br><i>那是什么？</i>;Chino::T1::Gramática y conectores
+的;<b>de</b><br>partícula de posesión o modificación («de»)<br><i>这是我的书。</i>;Chino::T1::Gramática y conectores
+会;<b>huì</b><br>saber (habilidad aprendida)<br><i>你会说什么语言？</i>;Chino::T1::Gramática y conectores
+一点儿;<b>yīdiǎnr</b><br>un poco de (delante de sustantivo)<br><i>我会说一点儿汉语。</i>;Chino::T1::Gramática y conectores
+有点儿;<b>yǒudiǎnr</b><br>un poco (delante de adjetivo)<br><i>我有点儿累。</i>;Chino::T1::Gramática y conectores
+都不;<b>dōu bù</b><br>ninguno / todos no (negación total)<br><i>我们都不是老师。</i>;Chino::T1::Gramática y conectores
+不都;<b>bù dōu</b><br>no todos (negación parcial)<br><i>我们不都是学生，他是老师。</i>;Chino::T1::Gramática y conectores
+每;<b>měi</b><br>cada<br><i>每个人都是学生</i>;Chino::T1::Gramática y conectores
+每天;<b>měitiān</b><br>todos los días / cada día<br><i>我每天学习。</i>;Chino::T1::Gramática y conectores
+一起;<b>yīqǐ</b><br>juntos / en compañía<br><i>咱们一起吃午饭吧！</i>;Chino::T1::Gramática y conectores
+一块儿;<b>yīkuàir</b><br>juntos (coloquial)<br><i>好！咱们一块儿去。</i>;Chino::T1::Gramática y conectores
+午饭;<b>wǔfàn</b><br>almuerzo / comida del mediodía<br><i>咱们一起吃午饭吧！</i>;Chino::T1::Gramática y conectores
+吧;<b>ba</b><br>partícula final de sugerencia o acuerdo<br><i>咱们一起吃午饭吧！</i>;Chino::T1::Gramática y conectores
+真;<b>zhēn</b><br>realmente / ¡qué...! (ante adjetivo)<br><i>你会说三种语言，真棒！</i>;Chino::T1::Gramática y conectores
+太;<b>tài</b><br>demasiado / muy (en 不太: no muy)<br><i>我的法语不太好。</i>;Chino::T1::Gramática y conectores
+又;<b>yòu</b><br>otra vez / de nuevo<br><i>对不起，我又来打扰你了。</i>;Chino::T1::Gramática y conectores
+可是;<b>kěshì</b><br>pero / sin embargo<br><i>我知道成龙，可是我不认识他！</i>;Chino::T1::Gramática y conectores
+但是;<b>dànshì</b><br>pero / sin embargo<br><i>我是汉语老师，但是我的专业是美术。</i>;Chino::T1::Gramática y conectores
+常常;<b>chángcháng</b><br>a menudo / con frecuencia<br><i>他们常常在图书馆学习。</i>;Chino::T1::Gramática y conectores
+就;<b>jiù</b><br>justo / precisamente<br><i>在那儿，就在你前面！</i>;Chino::T1::Gramática y conectores
+家;<b>jiā</b><br>familia / casa / hogar<br><i>你家有几口人？</i>;Chino::T2::Familia y relaciones
+家庭;<b>jiātíng</b><br>familia / hogar<br><i>请介绍一下你的家庭</i>;Chino::T2::Familia y relaciones
+口;<b>kǒu</b><br>clasificador para miembros de la familia (y cerdos)<br><i>我家有四口人。</i>;Chino::T2::Familia y relaciones
+爸爸;<b>bàba</b><br>papá / padre<br><i>你爸爸做什么工作？</i>;Chino::T2::Familia y relaciones
+妈妈;<b>māma</b><br>mamá / madre<br><i>我妈妈也是老师。</i>;Chino::T2::Familia y relaciones
+父母;<b>fùmǔ</b><br>padres (padre y madre)<br><i>你的父母怎么样？</i>;Chino::T2::Familia y relaciones
+父亲;<b>fùqīn</b><br>padre (formal)<br><i>我的父亲是医生</i>;Chino::T2::Familia y relaciones
+母亲;<b>mǔqīn</b><br>madre (formal)<br><i>我的母亲是老师</i>;Chino::T2::Familia y relaciones
+爷爷;<b>yéye</b><br>abuelo paterno<br><i>我爷爷今年八十岁</i>;Chino::T2::Familia y relaciones
+奶奶;<b>nǎinai</b><br>abuela paterna<br><i>我家有爸爸、妈妈、奶奶和我。</i>;Chino::T2::Familia y relaciones
+外公;<b>wàigōng</b><br>abuelo materno<br><i>外公和外婆</i>;Chino::T2::Familia y relaciones
+外婆;<b>wàipó</b><br>abuela materna<br><i>外公和外婆</i>;Chino::T2::Familia y relaciones
+哥哥;<b>gēge</b><br>hermano mayor<br><i>我有一个哥哥，还有一个姐姐。</i>;Chino::T2::Familia y relaciones
+姐姐;<b>jiějie</b><br>hermana mayor<br><i>我有一个哥哥，还有一个姐姐。</i>;Chino::T2::Familia y relaciones
+弟弟;<b>dìdi</b><br>hermano menor<br><i>那个人是我弟弟</i>;Chino::T2::Familia y relaciones
+妹妹;<b>mèimei</b><br>hermana menor<br><i>这个人是我妹妹</i>;Chino::T2::Familia y relaciones
+兄弟姐妹;<b>xiōngdì jiěmèi</b><br>hermanos y hermanas<br><i>你有兄弟姐妹吗？</i>;Chino::T2::Familia y relaciones
+独生子;<b>dúshēngzǐ</b><br>hijo único<br><i>我是独生子</i>;Chino::T2::Familia y relaciones
+独生女;<b>dúshēngnǚ</b><br>hija única<br><i>没有，我是独生女。</i>;Chino::T2::Familia y relaciones
+丈夫;<b>zhàngfu</b><br>marido / esposo<br><i>她丈夫是工程师</i>;Chino::T2::Familia y relaciones
+老公;<b>lǎogōng</b><br>marido (coloquial)<br><i>这是我老公</i>;Chino::T2::Familia y relaciones
+妻子;<b>qīzi</b><br>esposa (formal)<br><i>他妻子是律师</i>;Chino::T2::Familia y relaciones
+太太;<b>tàitai</b><br>esposa / señora (cortés)<br><i>这是王太太</i>;Chino::T2::Familia y relaciones
+老婆;<b>lǎopó</b><br>esposa / mujer (coloquial)<br><i>这是我老婆</i>;Chino::T2::Familia y relaciones
+男朋友;<b>nánpéngyou</b><br>novio<br><i>两个男朋友，喜欢一个女孩子。</i>;Chino::T2::Familia y relaciones
+孩子;<b>háizi</b><br>hijo/a / hijos / niño/a<br><i>你有孩子吗？</i>;Chino::T2::Familia y relaciones
+儿子;<b>érzi</b><br>hijo (varón)<br><i>我有一个儿子和一个女儿。</i>;Chino::T2::Familia y relaciones
+女儿;<b>nǚ'ér</b><br>hija<br><i>我有一个儿子和一个女儿。</i>;Chino::T2::Familia y relaciones
+班;<b>bān</b><br>clase / grupo de alumnos<br><i>你们班有多少个学生？</i>;Chino::T2::Familia y relaciones
+怎么样;<b>zěnmeyàng</b><br>¿qué tal? / ¿cómo (está)?<br><i>你的父母怎么样？</i>;Chino::T2::Familia y relaciones
+还;<b>hái</b><br>además / también (añade información)<br><i>我有一个哥哥，还有一个姐姐。</i>;Chino::T2::Ocio y compras
+还是;<b>háishi</b><br>¿o? (en preguntas de elección)<br><i>你是老师还是学生？</i>;Chino::T2::Ocio y compras
+买;<b>mǎi</b><br>comprar<br><i>你在超市买什么？</i>;Chino::T2::Ocio y compras
+超市;<b>chāoshì</b><br>supermercado<br><i>你在超市买什么？</i>;Chino::T2::Ocio y compras
+书店;<b>shūdiàn</b><br>librería<br><i>明天去书店还是后天去书店？</i>;Chino::T2::Ocio y compras
+香蕉;<b>xiāngjiāo</b><br>plátano / banana<br><i>我买香蕉，还买苹果。</i>;Chino::T2::Ocio y compras
+苹果;<b>píngguǒ</b><br>manzana<br><i>我买香蕉，还买苹果。</i>;Chino::T2::Ocio y compras
+菜;<b>cài</b><br>plato de comida / cocina / verdura<br><i>今天吃中国菜还是韩国菜？</i>;Chino::T2::Ocio y compras
+做饭;<b>zuòfàn</b><br>cocinar<br><i>他很会做饭</i>;Chino::T2::Ocio y compras
+楼;<b>lóu</b><br>edificio (de varias plantas) / piso<br><i>留学生楼西边有什么？</i>;Chino::T2::Ocio y compras
+西边;<b>xībiān</b><br>oeste / lado oeste<br><i>西边有一个饭馆，还有一个超市。</i>;Chino::T2::Ocio y compras
+东边;<b>dōngbiān</b><br>este / lado este<br><i>这儿有一个超市，东边还有一个超市。</i>;Chino::T2::Ocio y compras
+喜欢;<b>xǐhuan</b><br>gustar<br><i>你喜欢香蕉还是苹果？</i>;Chino::T2::Ocio y compras
+爱;<b>ài</b><br>amar / querer<br><i>她爱这个还是爱那个？</i>;Chino::T2::Ocio y compras
+觉得;<b>juéde</b><br>parecer / opinar / sentir<br><i>你觉得这个帅还是那个帅？</i>;Chino::T2::Ocio y compras
+帅;<b>shuài</b><br>guapo / apuesto<br><i>两个都很帅。</i>;Chino::T2::Ocio y compras
+猜;<b>cāi</b><br>adivinar<br><i>你猜猜！</i>;Chino::T2::Ocio y compras
+继续;<b>jìxù</b><br>continuar / seguir<br><i>明天继续看！</i>;Chino::T2::Ocio y compras
+刚;<b>gāng</b><br>acabar de / recién<br><i>我刚锻炼了身体</i>;Chino::T2::Ocio y compras
+看电视;<b>kàn diànshì</b><br>ver la televisión<br><i>你看书还是看电视？</i>;Chino::T2::Ocio y compras
+跑步;<b>pǎobù</b><br>correr / hacer footing<br><i>你早上跑步还是晚上跑步？</i>;Chino::T2::Ocio y compras
+游泳;<b>yóuyǒng</b><br>nadar<br><i>你喜欢游泳还是跑步？</i>;Chino::T2::Ocio y compras
+打网球;<b>dǎ wǎngqiú</b><br>jugar al tenis<br><i>大卫会打网球</i>;Chino::T2::Ocio y compras
+滑冰;<b>huábīng</b><br>patinar sobre hielo<br><i>他会滑冰</i>;Chino::T2::Ocio y compras
+打太极拳;<b>dǎ tàijíquán</b><br>practicar taichí<br><i>林平会打太极拳</i>;Chino::T2::Ocio y compras
+开车;<b>kāichē</b><br>conducir (un coche)<br><i>金浩会开车，还会唱歌。</i>;Chino::T2::Ocio y compras
+唱歌;<b>chànggē</b><br>cantar<br><i>他还会唱歌</i>;Chino::T2::Ocio y compras
+理发;<b>lǐfà</b><br>cortar el pelo / cortarse el pelo<br><i>山田会理发</i>;Chino::T2::Ocio y compras
+锻炼身体;<b>duànliàn shēntǐ</b><br>hacer ejercicio físico<br><i>我刚锻炼了身体</i>;Chino::T2::Ocio y compras
+年;<b>nián</b><br>año<br><i>今年是什么年？</i>;Chino::T2::Fechas y tiempo
+月;<b>yuè</b><br>mes / luna<br><i>一年有十二个月</i>;Chino::T2::Fechas y tiempo
+日;<b>rì</b><br>día del mes (escrito) / sol<br><i>十月一日</i>;Chino::T2::Fechas y tiempo
+号;<b>hào</b><br>día del mes (oral) / número<br><i>今天是五月十四号</i>;Chino::T2::Fechas y tiempo
+星期;<b>xīngqī</b><br>semana (con número: día de la semana)<br><i>今天星期几？</i>;Chino::T2::Fechas y tiempo
+星期天;<b>xīngqītiān</b><br>domingo<br><i>十一月有几个星期天？</i>;Chino::T2::Fechas y tiempo
+周;<b>zhōu</b><br>semana (forma breve: 周一 a 周日)<br><i>周一到周日</i>;Chino::T2::Fechas y tiempo
+天;<b>tiān</b><br>día (de duración) / cielo<br><i>一个星期有七天</i>;Chino::T2::Fechas y tiempo
+前天;<b>qiántiān</b><br>anteayer<br><i>前天是三十号</i>;Chino::T2::Fechas y tiempo
+昨天;<b>zuótiān</b><br>ayer<br><i>昨天星期三</i>;Chino::T2::Fechas y tiempo
+今天;<b>jīntiān</b><br>hoy<br><i>今天星期四</i>;Chino::T2::Fechas y tiempo
+明天;<b>míngtiān</b><br>mañana<br><i>明天是几月几号？</i>;Chino::T2::Fechas y tiempo
+后天;<b>hòutiān</b><br>pasado mañana<br><i>明天去书店还是后天去书店？</i>;Chino::T2::Fechas y tiempo
+去年;<b>qùnián</b><br>el año pasado<br><i>去年我在中国</i>;Chino::T2::Fechas y tiempo
+今年;<b>jīnnián</b><br>este año<br><i>今年是龙年。</i>;Chino::T2::Fechas y tiempo
+明年;<b>míngnián</b><br>el año que viene<br><i>明年我去北京</i>;Chino::T2::Fechas y tiempo
+现在;<b>xiànzài</b><br>ahora<br><i>你现在忙不忙？</i>;Chino::T2::Fechas y tiempo
+时间;<b>shíjiān</b><br>tiempo<br><i>你星期几有时间？</i>;Chino::T2::Fechas y tiempo
+生日;<b>shēngrì</b><br>cumpleaños<br><i>你的生日是几月几号？</i>;Chino::T2::Fechas y tiempo
+节日;<b>jiérì</b><br>festividad / día festivo<br><i>中国最重要的传统节日是什么节？</i>;Chino::T2::Festividades y cultura
+传统;<b>chuántǒng</b><br>tradición / tradicional<br><i>中国最重要的传统节日是什么节？</i>;Chino::T2::Festividades y cultura
+农历;<b>nónglì</b><br>calendario lunar tradicional chino<br><i>是春节，在农历正月初一。</i>;Chino::T2::Festividades y cultura
+正月;<b>zhēngyuè</b><br>primer mes del calendario lunar<br><i>正月十五是元宵节，我们吃汤圆。</i>;Chino::T2::Festividades y cultura
+初一;<b>chūyī</b><br>primer día del mes lunar<br><i>是春节，在农历正月初一。</i>;Chino::T2::Festividades y cultura
+除夕;<b>chúxī</b><br>Nochevieja del Año Nuevo lunar<br><i>除夕晚上吃年夜饭</i>;Chino::T2::Festividades y cultura
+元旦;<b>Yuándàn</b><br>Año Nuevo solar (1 de enero)<br><i>元旦是一月一日</i>;Chino::T2::Festividades y cultura
+春节;<b>Chūnjié</b><br>Fiesta de la Primavera (Año Nuevo chino)<br><i>春节是农历正月初一</i>;Chino::T2::Festividades y cultura
+元宵节;<b>Yuánxiāojié</b><br>Fiesta de los Farolillos<br><i>正月十五是元宵节，我们吃汤圆。</i>;Chino::T2::Festividades y cultura
+汤圆;<b>tāngyuán</b><br>bolitas dulces de arroz glutinoso<br><i>正月十五是元宵节，我们吃汤圆。</i>;Chino::T2::Festividades y cultura
+清明节;<b>Qīngmíngjié</b><br>Fiesta de Qingming (honrar a los antepasados)<br><i>清明节去扫墓</i>;Chino::T2::Festividades y cultura
+扫墓;<b>sǎomù</b><br>visitar y limpiar las tumbas<br><i>清明节人们去扫墓</i>;Chino::T2::Festividades y cultura
+端午节;<b>Duānwǔjié</b><br>Fiesta del Barco del Dragón<br><i>端午节吃粽子</i>;Chino::T2::Festividades y cultura
+粽子;<b>zòngzi</b><br>tamal chino de arroz glutinoso en hoja de bambú<br><i>端午节吃粽子</i>;Chino::T2::Festividades y cultura
+中秋节;<b>Zhōngqiūjié</b><br>Fiesta del Medio Otoño<br><i>中秋节是农历八月十五，吃月饼。</i>;Chino::T2::Festividades y cultura
+月饼;<b>yuèbǐng</b><br>pastel de luna<br><i>中秋节吃月饼</i>;Chino::T2::Festividades y cultura
+国庆节;<b>Guóqìngjié</b><br>Día Nacional (1 de octubre)<br><i>中国的国庆节是十月一日</i>;Chino::T2::Festividades y cultura
+最;<b>zuì</b><br>el más (marca de superlativo)<br><i>中国最重要的传统节日是什么节？</i>;Chino::T2::Festividades y cultura
+重要;<b>zhòngyào</b><br>importante<br><i>中国最重要的传统节日是什么节？</i>;Chino::T2::Festividades y cultura
+生肖;<b>shēngxiào</b><br>signo del zodíaco chino<br><i>十二生肖</i>;Chino::T2::Animales y horóscopo
+属;<b>shǔ</b><br>ser del signo zodiacal de<br><i>你属什么？——我属狗。</i>;Chino::T2::Animales y horóscopo
+鼠;<b>shǔ</b><br>rata / ratón (1.er signo zodiacal)<br><i>我属鼠</i>;Chino::T2::Animales y horóscopo
+牛;<b>niú</b><br>buey / vaca / toro (2.º signo zodiacal)<br><i>一头牛</i>;Chino::T2::Animales y horóscopo
+虎;<b>hǔ</b><br>tigre (3.er signo zodiacal)<br><i>她属虎</i>;Chino::T2::Animales y horóscopo
+兔;<b>tù</b><br>conejo (4.º signo zodiacal)<br><i>我妹妹属兔</i>;Chino::T2::Animales y horóscopo
+龙;<b>lóng</b><br>dragón (5.º signo zodiacal)<br><i>今年是龙年。</i>;Chino::T2::Animales y horóscopo
+蛇;<b>shé</b><br>serpiente (6.º signo zodiacal)<br><i>一条蛇</i>;Chino::T2::Animales y horóscopo
+马;<b>mǎ</b><br>caballo (7.º signo zodiacal)<br><i>一匹马</i>;Chino::T2::Animales y horóscopo
+羊;<b>yáng</b><br>cabra / oveja (8.º signo zodiacal)<br><i>一群羊</i>;Chino::T2::Animales y horóscopo
+猴;<b>hóu</b><br>mono (9.º signo zodiacal)<br><i>他属猴</i>;Chino::T2::Animales y horóscopo
+鸡;<b>jī</b><br>gallo / pollo (10.º signo zodiacal)<br><i>我属鸡。</i>;Chino::T2::Animales y horóscopo
+狗;<b>gǒu</b><br>perro (11.º signo zodiacal)<br><i>我喜欢养狗。</i>;Chino::T2::Animales y horóscopo
+猪;<b>zhū</b><br>cerdo (12.º signo zodiacal)<br><i>一头猪</i>;Chino::T2::Animales y horóscopo
+养;<b>yǎng</b><br>criar / tener (mascotas o animales)<br><i>你喜欢养宠物吗？</i>;Chino::T2::Animales y horóscopo
+宠物;<b>chǒngwù</b><br>mascota / animal de compañía<br><i>你喜欢养宠物吗？</i>;Chino::T2::Animales y horóscopo
+动物;<b>dòngwù</b><br>animal<br><i>你喜欢什么动物？</i>;Chino::T2::Animales y horóscopo
+猫;<b>māo</b><br>gato<br><i>我喜欢养猫，我有两只猫</i>;Chino::T2::Animales y horóscopo
+乌龟;<b>wūguī</b><br>tortuga<br><i>那是一只乌龟。</i>;Chino::T2::Animales y horóscopo
+兔子;<b>tùzi</b><br>conejo (nombre cotidiano)<br><i>一只兔子</i>;Chino::T2::Animales y horóscopo
+鸟;<b>niǎo</b><br>pájaro / ave<br><i>一群鸟</i>;Chino::T2::Animales y horóscopo
+鱼;<b>yú</b><br>pez / pescado<br><i>一条鱼</i>;Chino::T2::Animales y horóscopo
+只;<b>zhī</b><br>clasificador de animales pequeños y aves (adv. zhǐ: solo)<br><i>我有两只猫</i>;Chino::T2::Animales y horóscopo
+条;<b>tiáo</b><br>clasif. de animales o cosas largas y peces<br><i>一条鱼</i>;Chino::T2::Animales y horóscopo
+匹;<b>pǐ</b><br>clasificador para caballos<br><i>一匹马</i>;Chino::T2::Animales y horóscopo
+头;<b>tóu</b><br>clasif. para ganado o animales grandes / cabeza<br><i>一头牛</i>;Chino::T2::Animales y horóscopo
+群;<b>qún</b><br>grupo / manada / rebaño / bandada<br><i>一群鸟</i>;Chino::T2::Animales y horóscopo
+位;<b>wèi</b><br>clasificador cortés para personas<br><i>您好！欢迎光临，请问几位？</i>;Chino::T2::Animales y horóscopo

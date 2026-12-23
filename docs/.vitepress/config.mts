@@ -19,7 +19,7 @@ function extractTitle(raw: string, fallback: string) {
 const TEMA_TITLES: Record<string, string> = {
   '0': 'Tema 0 — Introducción y Pinyin',
   '1': 'Tema 1 — Saludos, Nacionalidades e Idiomas',
-  '2': 'Tema 2 — La Familia y Relaciones Personales'
+  '2': 'Tema 2 — Familia, Fechas, Festividades y Mascotas'
 }
 
 function getLessonSidebarGroups() {

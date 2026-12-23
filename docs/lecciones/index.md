@@ -46,8 +46,13 @@ Selecciona una lección para consultar su vocabulario con pinyin diacrítico, es
 23. [Lección 1.23: ¿Dónde Vives? (你住在哪儿？), Ciudades del Mundo y Repaso de Datos Personales](./180%20On%20vius%20你住哪儿)
 24. [Examen](./199%20Examen)
 
-## Tema 2 — La Familia y Relaciones Personales
+## Tema 2 — Familia, Fechas, Festividades y Mascotas
 
 1. [Lección 2.1: Miembros de la Familia (I), Uso del Diccionario y Demostrativos con 个 (这个人是谁？)](./208%20家庭成员%20familia%2000)
 2. [Lección 2.2: La Familia (II), Árbol Familiar, 几 vs. 多少 y Clasificadores 个 / 口](./210%20家庭%20familia%2001)
 3. [Lección 2.3: El Adverbio 还 (1) — Añadir Información («además / también»)](./218%20还%201%20表示有所补充uso%20de%20_还_)
+4. [Lección 2.4: Oraciones Disyuntivas con 还是 (A还是B？) y Habilidades con 会](./238%20oració%20disjuntiva%20X还是Y)
+5. [Lección 2.5: Expresión de la Fecha y el Tiempo (年月日, 星期, 生日 y ……，对吗？)](./242%20日期表达法%20Expressió%20del%20temps)
+6. [Lección 2.6: El Horóscopo Chino — Los Doce Animales del Zodíaco (十二生肖 / 你属什么？)](./258%20生肖%20L'horòscop%20xinès)
+7. [Lección 2.7: Festividades Tradicionales Chinas y Fiestas Occidentales / Catalanas (中国的节日)](./270%20中国的节日%20Festivitats)
+8. [Lección 2.8: Mascotas, Animales y Clasificadores Específicos (只, 条, 匹, 头, 群 y 位)](./280%20养宠物Mascotes)
